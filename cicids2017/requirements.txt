@@ -1,0 +1,29 @@
+# Core dependencies for GAT-Mamba-GCSSM on CICIDS2017
+
+# PyTorch (install from pytorch.org based on your CUDA version)
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+
+# PyTorch Geometric
+torch-geometric>=2.3.0
+torch-scatter>=2.1.0
+torch-sparse>=0.6.15
+
+# Mamba State Space Model
+mamba-ssm==1.2.0.post1
+causal-conv1d==1.0.2
+
+# Data processing
+pandas>=1.5.0
+numpy>=1.24.0
+scikit-learn>=1.2.0
+
+# Utilities
+tqdm>=4.65.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Optional (for visualization)
+networkx>=3.0
+tensorboard>=2.12.0
